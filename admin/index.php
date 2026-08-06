@@ -6,10 +6,10 @@
 // ============================================
 // CONFIGURATION
 // ============================================
-define('DB_HOST', 'localhost:3308');
-define('DB_NAME', 'tapi_overseas');
-define('DB_USER', 'root');        // Change to your database username
-define('DB_PASS', '');            // Change to your database password
+define('DB_HOST', 'localhost');
+define('DB_NAME', 'u677332555_tapioverseas');
+define('DB_USER', 'u677332555_tapioverseas');        // Change to your database username
+define('DB_PASS', 'TapiOverseas@786');            // Change to your database password
 define('DB_CHARSET', 'utf8mb4');
 
 // ============================================
