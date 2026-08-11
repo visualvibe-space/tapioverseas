@@ -6,15 +6,25 @@
 // ============================================
 // CONFIGURATION
 // ============================================
-define('DB_HOST', 'localhost');
-define('DB_NAME', 'u677332555_tapioverseas');
-define('DB_USER', 'u677332555_tapioverseas');        // Change to your database username
-define('DB_PASS', 'TapiOverseas@786');          // Change to your database password
-define('DB_CHARSET', 'utf8mb4');
+// define('DB_HOST', 'localhost');
+// define('DB_NAME', 'u677332555_tapioverseas');
+// define('DB_USER', 'u677332555_tapioverseas');      
+// define('DB_PASS', 'TapiOverseas@786');          
+// define('DB_CHARSET', 'utf8mb4');
 
 // ============================================
 // DATABASE CONNECTION
 // ============================================
+
+define('DB_HOST', 'localhost:3308');
+define('DB_NAME', 'tapi_overseas');
+define('DB_USER', 'root');      
+define('DB_PASS', '');          
+define('DB_CHARSET', 'utf8mb4');
+
+
+
+
 try {
     $pdo = new PDO(
         "mysql:host=" . DB_HOST . ";dbname=" . DB_NAME . ";charset=" . DB_CHARSET,
@@ -413,7 +423,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['submit_contact'])) {
 
             <!-- Logo & Branding -->
             <a class="navbar-brand d-flex align-items-center" href="index.php">
-                <img src="images/logo.png" class="logo me-3" alt="TAPI Overseas Logo" style="height: 40px; width: auto;" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'40\' height=\'40\'><circle cx=\'20\' cy=\'20\' r=\'18\' fill=\'%230b2239\'/></svg>'">
+                <img src="images/logo.png" class="logo" alt="TAPI Overseas Logo" style="height: 40px; width: auto;" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'40\' height=\'40\'><circle cx=\'20\' cy=\'20\' r=\'18\' fill=\'%230b2239\'/></svg>'">
                 <div class="brand-text-group">
                     <span class="brand-title">TAPI OVERSEAS LLP</span>
                     <span class="brand-tagline">Trade Beyond Boundaries</span>
@@ -516,7 +526,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['submit_contact'])) {
                                 <i class="bi bi-envelope-fill text-primary fs-5 me-2 mt-1"></i>
                                 <h5 class="fw-bold text-dark mb-0 pt-1">Email Support</h5>
                             </div>
-                            <p class="text-muted small ps-4 mb-0"><a href="mailto:contact@tapioverseas.com" class="text-decoration-none text-muted">contact@tapioverseas.com</a></p>
+                            <p class="text-muted small ps-4 mb-0"><a href="mailto:info.tapioverseas@gmail.com" class="text-decoration-none text-muted">info.tapioverseas@gmail.com</a></p>
                         </div>
 
                         <!-- Branch Locations -->
@@ -525,8 +535,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['submit_contact'])) {
                                 <i class="bi bi-building text-primary fs-5 me-2 mt-1"></i>
                                 <h5 class="fw-bold text-dark mb-0 pt-1">Branch Locations</h5>
                             </div>
-                            <p class="text-muted small ps-4 mb-2"><strong>Mumbai:</strong> Office No. 608/B, Shelton Sapphire, Sector 15 Belapur, Navi Mumbai - 400 614, Maharashtra</p>
-                            <p class="text-muted small ps-4 mb-0"><strong>Gandhidham:</strong> Office No. 112, Iconic Business Centre, Sector 8 Gandhidham, Kutch - 370201, Gujarat</p>
+                            <p class="text-muted small ps-4 mb-0"><strong>Surat:</strong> G-25, RAJ MAHEL COMPLEX, VIP Road, Vesu, Surat - 395007 Gujarat, India</p>  
+                            <p class="text-muted small ps-4 mb-2"><strong>Dubai:</strong> Ajman One Tower , Ajman, UAE</p>
+                            <p class="text-muted large ps-4 mb-0"><strong>Contact us:</strong></p>
+                            <p class="text-muted large ps-4 mb-0"><strong></strong><b> Mr Mukesh Kumar (CEO)</b></p>
+                            <p class="text-muted large ps-4 mb-0"><strong></strong><b> Mr Vikram Shetty (HoIB)</b></p>
                         </div>
                     </div>
                 </div>
@@ -620,15 +633,19 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['submit_contact'])) {
                 <div class="col-6 col-md-3 col-lg-2">
                     <h5 class="footer-col-title text-uppercase mb-3">Site Information</h5>
                     <ul class="list-unstyled footer-links">
-                        <li class="mb-2"><a href="#">Terms & Conditions</a></li>
-                        <li class="mb-2"><a href="#">Privacy Policy</a></li>
+                        <li class="mb-2"><a href="terms-condition.html">Terms & Conditions</a></li>
+                        <li class="mb-2"><a href="privacy-policy.html">Privacy Policy</a></li>
                     </ul>
                 </div>
                 <div class="col-md-6 col-lg-5">
                     <h5 class="footer-col-title text-uppercase mb-3">Locations</h5>
                     <div class="location-item mb-3">
-                        <p class="fw-bold mb-1 text-dark">Surat, Gujarat</p>
+                        <p class="fw-bold mb-1 text-dark">📍 Surat, Gujarat</p>
                         <p class="text-muted small mb-0">SHOP NO. G-25, RAJ MAHEL COMPLEX, VIP Road, Vesu, Surat - 395007 Gujarat, India</p>
+                    </div>
+                    <div class="location-item mb-3">
+                        <p class="fw-bold mb-1 text-dark">📍 Dubai, UAE</p>
+                        <p class="text-muted small mb-0">Ajman One Tower , Ajman, UAE</p>
                     </div>
                 </div>
             </div>
@@ -639,7 +656,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['submit_contact'])) {
             </div>
         </div>
     </footer>
-
     <!-- ============================================
     SCRIPTS
     ============================================ -->

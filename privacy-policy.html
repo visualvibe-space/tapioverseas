@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Privacy Policy | TAPI OVERSEAS LLP</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Google Fonts: Montserrat -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <style>
+        /* ==========================================
+           PRIVACY POLICY PAGE
+        ========================================== */
+
+        .legal-hero {
+            position: relative;
+            min-height: 430px;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            background:
+                linear-gradient(
+                    110deg,
+                    rgba(4, 14, 22, 0.96),
+                    rgba(7, 22, 36, 0.92)
+                );
+        }
+
+        .legal-hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(
+                    circle at 80% 30%,
+                    rgba(197, 160, 89, 0.12),
+                    transparent 35%
+                );
+        }
+
+        .legal-hero-content {
+            position: relative;
+            z-index: 2;
+            padding-top: 80px;
+        }
+
+        .legal-eyebrow {
+            display: inline-block;
+            color: var(--accent-color);
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            margin-bottom: 18px;
+        }
+
+        .legal-hero h1 {
+            color: #ffffff;
+            font-size: clamp(2.5rem, 5vw, 4.2rem);
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 20px;
+        }
+
+        .legal-hero p {
+            max-width: 650px;
+            color: rgba(255, 255, 255, 0.75);
+            font-size: 1rem;
+            line-height: 1.7;
+            font-weight: 300;
+        }
+
+        .legal-section {
+            background: #ffffff;
+            padding: 85px 0;
+        }
+
+        .legal-intro {
+            max-width: 850px;
+            margin: 0 auto 55px;
+            text-align: center;
+        }
+
+        .legal-intro p {
+            color: #666;
+            line-height: 1.8;
+            font-size: 0.98rem;
+        }
+
+        .legal-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .privacy-item {
+            padding: 0 0 35px;
+            margin-bottom: 35px;
+            border-bottom: 1px solid #e8e8e8;
+        }
+
+        .privacy-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+
+        .privacy-number {
+            color: var(--accent-color);
+            font-size: 0.8rem;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+
+        .privacy-item h2 {
+            color: var(--primary-dark);
+            font-size: 1.35rem;
+            font-weight: 700;
+            margin-bottom: 14px;
+        }
+
+        .privacy-item p {
+            color: #555;
+            font-size: 0.95rem;
+            line-height: 1.85;
+            margin-bottom: 14px;
+        }
+
+        .privacy-item p:last-child {
+            margin-bottom: 0;
+        }
+
+        .privacy-item ul {
+            margin-top: 10px;
+            padding-left: 22px;
+        }
+
+        .privacy-item li {
+            color: #555;
+            font-size: 0.95rem;
+            line-height: 1.85;
+            margin-bottom: 7px;
+        }
+
+        .contact-box {
+            margin-top: 55px;
+            padding: 35px;
+            background: #f8f9fa;
+            border-left: 4px solid var(--accent-color);
+            border-radius: 8px;
+        }
+
+        .contact-box h3 {
+            color: var(--primary-dark);
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .contact-box p {
+            color: #555;
+            font-size: 0.92rem;
+            line-height: 1.7;
+            margin-bottom: 5px;
+        }
+
+        .last-updated {
+            font-size: 0.78rem;
+            color: #888;
+            margin-top: 12px;
+        }
+
+        @media (max-width: 991.98px) {
+
+            .legal-hero {
+                min-height: 380px;
+            }
+
+            .legal-hero-content {
+                padding-top: 100px;
+            }
+
+            .legal-section {
+                padding: 60px 0;
+            }
+        }
+
+        @media (max-width: 575.98px) {
+
+            .legal-hero {
+                min-height: 350px;
+            }
+
+            .legal-hero-content {
+                padding-top: 90px;
+            }
+
+            .legal-hero h1 {
+                font-size: 2.4rem;
+            }
+
+            .legal-section {
+                padding: 50px 0;
+            }
+
+            .privacy-item h2 {
+                font-size: 1.2rem;
+            }
+
+            .privacy-item p,
+            .privacy-item li {
+                font-size: 0.9rem;
+            }
+
+            .contact-box {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ==========================================
+         NAVBAR
+    ========================================== -->
+
+    <nav class="navbar navbar-expand-lg fixed-top custom-navbar">
+
+        <div class="container">
+
+            <!-- Logo & Branding -->
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+
+                <img
+                    src="images/logo.png"
+                    class="logo logo2 "
+                    alt="TAPI Overseas Logo"
+                >
+
+                <div class="brand-text-group">
+                    <span class="brand-title">TAPI OVERSEAS LLP</span>
+                    <span class="brand-tagline">Trade Beyond Boundaries</span>
+                </div>
+
+            </a>
+
+            <!-- Mobile Button -->
+            <button
+                class="navbar-toggler border-0 shadow-none"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbar"
+                aria-controls="navbar"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <i class="bi bi-list text-dark fs-2 hamburger-icon"></i>
+
+            </button>
+
+            <!-- Navigation -->
+            <div
+                class="collapse navbar-collapse justify-content-end"
+                id="navbar">
+
+                <ul class="navbar-nav align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.php">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="commodities.html">
+                            Products
+                        </a>
+                    </li>
+
+                    <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+                        <a
+                            class="btn btn-outline-custom rounded-pill px-4"
+                            href="contact.php">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ==========================================
+         PRIVACY POLICY HERO
+    ========================================== -->
+
+    <section class="legal-hero">
+
+        <div class="container">
+
+            <div class="legal-hero-content">
+
+                <span class="legal-eyebrow">
+                    Legal Information
+                </span>
+
+                <h1>
+                    Privacy<br>
+                    Policy
+                </h1>
+
+                <p>
+                    Your privacy matters to us. This policy explains how
+                    TAPI OVERSEAS LLP collects, uses, protects, and manages
+                    information provided through our website and services.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         PRIVACY POLICY CONTENT
+    ========================================== -->
+
+    <section class="legal-section">
+
+        <div class="container">
+
+            <div class="legal-intro">
+
+                <h2 class="section-title">
+                    Your Privacy
+                </h2>
+
+                <div class="title-underline mx-auto"></div>
+
+                <p>
+                    TAPI OVERSEAS LLP is committed to respecting the privacy
+                    of visitors, customers, business partners, and other
+                    individuals who interact with us. This Privacy Policy
+                    explains the types of information we may collect and
+                    how that information may be used and protected.
+                </p>
+
+            </div>
+
+
+            <div class="legal-content">
+
+                <!-- 01 -->
+
+                <div class="privacy-item">
+
+                    <div class="privacy-number">
+                        01 — Information We Collect
+                    </div>
+
+                    <h2>
+                        Information We Collect
+                    </h2>
+
+                    <p>
+                        We may collect information about you through
+                        different interactions with our website and
+                        business activities, including:
+                    </p>
+
+                    <ul>
+
+                        <li>
+                            <strong>Personal Information:</strong>
+                            Your name, email address, phone number,
+                            company name, and other contact information
+                            that you voluntarily provide through forms
+                            or business enquiries.
+                        </li>
+
+                        <li>
+                            <strong>Business Information:</strong>
+                            Information relating to your trading
+                            requirements, product interests, quantities,
+                            specifications, and other details provided
+                            during business enquiries or quotation
+                            requests.
+                        </li>
+
+                        <li>
+                            <strong>Technical Information:</strong>
+                            Information such as IP address, browser type,
+                            operating system, device information, and
+                            other technical data that may be collected
+                            automatically when you access our website.
+                        </li>
+
+                        <li>
+                            <strong>Usage Information:</strong>
+                            Information about how you interact with our
+                            website, including pages visited, approximate
+                            browsing activity, and other usage information.
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- 02 -->
+
+                <div class="privacy-item">
+
+                    <div class="privacy-number">
+                        02 — Use of Information
+                    </div>
+
+                    <h2>
+                        How We Use Your Information
+                    </h2>
+
+                    <p>
+                        Information collected by TAPI OVERSEAS LLP may be
+                        used for legitimate business and operational
+                        purposes, including:
+                    </p>
+
+                    <ul>
+
+                        <li>
+                            Responding to enquiries and requests for
+                            information.
+                        </li>
+
+                        <li>
+                            Communicating with customers, suppliers,
+                            business partners, and prospective clients.
+                        </li>
+
+                        <li>
+                            Understanding and processing product or
+                            trading requirements.
+                        </li>
+
+                        <li>
+                            Improving our website, services, and user
+                            experience.
+                        </li>
+
+                        <li>
+                            Maintaining business records and fulfilling
+                            applicable legal or regulatory obligations.
+                        </li>
+
+                        <li>
+                            Protecting our business, website, users,
+                            and legal rights.
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- 03 -->
+
+                <div class="privacy-item">
+
+                    <div class="privacy-number">
+                        03 — Information Sharing
+                    </div>
+
+                    <h2>
+                        Information Sharing
+                    </h2>
+
+                    <p>
+                        TAPI OVERSEAS LLP does not sell, rent, or trade
+                        your personal information for monetary gain.
+                    </p>
+
+                    <p>
+                        We may share relevant information with trusted
+                        service providers, professional advisers, business
+                        partners, or other parties where reasonably
+                        necessary to operate our business, provide
+                        requested services, process transactions, or
+                        comply with applicable legal requirements.
+                    </p>
+
+                    <p>
+                        Information may also be disclosed where required
+                        by law, regulation, legal proceedings, or where
+                        necessary to protect the rights, property, or
+                        security of TAPI OVERSEAS LLP and others.
+                    </p>
+
+                </div>
+
+
+                <!-- 04 -->
+
+                <div class="privacy-item">
+
+                    <div class="privacy-number">
+                        04 — Data Security
+                    </div>
+
+                    <h2>
+                        Data Security
+                    </h2>
+
+                    <p>
+                        We take reasonable technical and organizational
+                        measures to protect personal information against
+                        unauthorized access, misuse, alteration,
+                        disclosure, loss, or destruction.
+                    </p>
+
+                    <p>
+                        However, no method of transmission over the
+                        Internet or method of electronic storage can be
+                        guaranteed to be completely secure. Accordingly,
+                        we cannot guarantee absolute security of
+                        information transmitted to or through our
+                        website.
+                    </p>
+
+                </div>
+
+
+                <!-- 05 -->
+
+                <div class="privacy-item">
+
+                    <div class="privacy-number">
+                        05 — Data Retention
+                    </div>
+
+                    <h2>
+                        Data Retention
+                    </h2>
+
+                    <p>
+                        We retain personal information only for as long
+                        as reasonably necessary to fulfill the purposes
+                        for which it was collected, maintain business
+                        records, provide services, resolve disputes,
+                        enforce agreements, and comply with applicable
+                        legal, accounting, or regulatory requirements.
+                    </p>
+
+                </div>
+
+
+                <!-- 06 -->
+
+                <div class="privacy-item">
+
+                    <div class="privacy-number">
+                        06 — Your Rights
+                    </div>
+
+                    <h2>
+                        Your Privacy Rights
+                    </h2>
+
+                    <p>
+                        Depending on applicable law and your circumstances,
+                        you may have certain rights relating to your
+                        personal information, which may include:
+                    </p>
+
+                    <ul>
+
+                        <li>
+                            Requesting access to personal information
+                            held about you.
+                        </li>
+
+                        <li>
+                            Requesting correction of inaccurate or
+                            incomplete information.
+                        </li>
+
+                        <li>
+                            Requesting deletion of personal information
+                            where legally applicable.
+                        </li>
+
+                        <li>
+                            Withdrawing consent where processing is
+                            based on consent.
+                        </li>
+
+                        <li>
+                            Raising concerns regarding the handling of
+                            your personal information.
+                        </li>
+
+                    </ul>
+
+                    <p>
+                        The availability and scope of these rights may
+                        depend on applicable laws and legal requirements.
+                    </p>
+
+                </div>
+
+
+                <!-- 07 -->
+
+                <div class="privacy-item">
+
+                    <div class="privacy-number">
+                        07 — Cookies
+                    </div>
+
+                    <h2>
+                        Cookies and Tracking Technologies
+                    </h2>
+
+                    <p>
+                        Our website may use cookies and similar
+                        technologies to support website functionality,
+                        understand website usage, improve performance,
+                        and enhance the browsing experience.
+                    </p>
+
+                    <p>
+                        You may be able to manage or disable cookies
+                        through your browser settings. Please note that
+                        disabling certain cookies may affect the
+                        functionality or availability of some features
+                        of the website.
+                    </p>
+
+                </div>
+
+
+                <!-- 08 -->
+
+                <div class="privacy-item">
+
+                    <div class="privacy-number">
+                        08 — Third-Party Websites
+                    </div>
+
+                    <h2>
+                        Third-Party Links
+                    </h2>
+
+                    <p>
+                        Our website may contain links to third-party
+                        websites, platforms, or services. These external
+                        websites operate independently and may have their
+                        own privacy policies and practices.
+                    </p>
+
+                    <p>
+                        TAPI OVERSEAS LLP is not responsible for the
+                        privacy practices, security, content, or policies
+                        of third-party websites. We recommend reviewing
+                        the privacy policy of any external website you
+                        choose to visit.
+                    </p>
+
+                </div>
+
+
+                <!-- 09 -->
+
+                <div class="privacy-item">
+
+                    <div class="privacy-number">
+                        09 — Policy Changes
+                    </div>
+
+                    <h2>
+                        Changes to This Privacy Policy
+                    </h2>
+
+                    <p>
+                        TAPI OVERSEAS LLP may update or modify this Privacy
+                        Policy from time to time to reflect changes in
+                        our business practices, technology, legal
+                        requirements, or services.
+                    </p>
+
+                    <p>
+                        Any updated version will be published on this
+                        page with a revised "Last Updated" date. We
+                        encourage you to review this page periodically
+                        for the latest information.
+                    </p>
+
+                </div>
+
+
+                <!-- 10 -->
+
+                <div class="privacy-item">
+
+                    <div class="privacy-number">
+                        10 — Contact Us
+                    </div>
+
+                    <h2>
+                        Contact Information
+                    </h2>
+
+                    <p>
+                        If you have questions, concerns, or requests
+                        regarding this Privacy Policy or the handling
+                        of your personal information, you may contact
+                        TAPI OVERSEAS LLP using the official contact
+                        information provided below.
+                    </p>
+
+                </div>
+
+
+                <!-- Contact Box -->
+
+                <div class="contact-box">
+
+                    <h3>
+                        TAPI OVERSEAS LLP
+                    </h3>
+
+                    <p>
+                        <strong>Surat, Gujarat</strong><br>
+                        G-25, RAJ MAHEL COMPLEX, VIP Road, Vesu, Surat -395007 Gujarat, India
+                    </p>
+
+                    <p>
+                        <strong>Dubai, UAE</strong><br>
+                        Ajman One Tower , Ajman, UAE
+                    </p>
+
+                    <div class="last-updated">
+                        Last Updated: August 2026
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         FOOTER
+    ========================================== -->
+
+    <footer class="footer-section pt-5 pb-4 bg-white border-top">
+
+        <div class="container py-lg-4">
+
+            <div class="row g-4 justify-content-between">
+
+                <div class="col-6 col-md-3 col-lg-2">
+
+                    <h5 class="footer-col-title text-uppercase mb-3">
+                        Quick Links
+                    </h5>
+
+                    <ul class="list-unstyled footer-links">
+
+                        <li class="mb-2">
+                            <a href="index.html">Home</a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="commodities.html">Products</a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="contact.php">Contact</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <div class="col-6 col-md-3 col-lg-2">
+
+                    <h5 class="footer-col-title text-uppercase mb-3">
+                        Site Information
+                    </h5>
+
+                    <ul class="list-unstyled footer-links">
+
+                        <li class="mb-2">
+                            <a href="terms-condition.html">
+                                Terms & Conditions
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="privacy-policy.html">
+                                Privacy Policy
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <div class="col-md-6 col-lg-5">
+
+                    <h5 class="footer-col-title text-uppercase mb-3">
+                        Locations
+                    </h5>
+
+                    <div class="location-item mb-3">
+
+                        <p class="fw-bold mb-1 text-dark">
+                            📍 Surat, Gujarat
+                        </p>
+
+                        <p class="text-muted small mb-0">
+                            G-25, RAJ MAHEL COMPLEX, VIP Road, Vesu, Surat -395007 Gujarat, India
+                        </p>
+
+                    </div>
+
+                    <div class="location-item">
+
+                        <p class="fw-bold mb-1 text-dark">
+                            📍 Dubai, UAE
+                        </p>
+
+                        <p class="text-muted small mb-0">
+                            Ajman One Tower , Ajman, UAE
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="row mt-5 pt-4 border-top">
+
+                <div class="col-12 text-center">
+
+                    <p class="text-muted small mb-0">
+                        &copy; 2026 TAPI OVERSEAS LLP.
+                        All Rights Reserved.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>

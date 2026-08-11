@@ -33,7 +33,7 @@
 
             <!-- Logo & Two-Line Corporate Branding Inside Navbar -->
             <a class="navbar-brand d-flex align-items-center" href="#">
-                <img src="images/logo.png" class="logo me-3" alt="TAPI Overseas Logo" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'40\' height=\'40\'><circle cx=\'20\' cy=\'20\' r=\'18\' fill=\'%230b2239\'/></svg>'">
+                <img src="images/logo.png" class="logo" alt="TAPI Overseas Logo" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'40\' height=\'40\'><circle cx=\'20\' cy=\'20\' r=\'18\' fill=\'%230b2239\'/></svg>'">
                 <div class="brand-text-group">
                     <span class="brand-title">TAPI OVERSEAS LLP</span>
                     <span class="brand-tagline">Trade Beyond Boundaries</span>
@@ -65,7 +65,7 @@
                         <a class="nav-link" href="commodities.html">Products</a>
                     </li>
                     <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
-                        <a class="btn btn-outline-custom rounded-pill px-4" href="contact.html">Contact</a>
+                        <a class="btn btn-outline-custom rounded-pill px-4" href="contact.php">Contact</a>
                     </li>
                 </ul>
             </div>
@@ -121,14 +121,14 @@
                 <div class="col-lg-7">
                     <div class="intro-highlight-box p-4 p-xl-4 mb-4">
                         <p class="intro-lead mb-0">
-                            Headquartered in Gujarat, India, Tapiovverseas LLP is a dynamic and forward-thinking enterprise operating at the forefront of international trade. We specialize in cross-border sourcing, trading, and business facilitation across a diverse and robust portfolio of global commodities.
+                            Headquartered in Gujarat, India, Tapi Overseas LLP is a dynamic and forward-thinking enterprise operating at the forefront of international trade. We specialize in cross-border sourcing, trading, and business facilitation across a diverse and robust portfolio of global commodities.
                         </p>
                     </div>
                     <p class="intro-body-text">
                         From critical industrial metals and industrial-grade scraps to essential fertilizers, agro-commodities, petrochemicals, and specialized solvents, we bridge the gap between global demand and supply. Operating seamlessly as both direct importers and exporters, we leverage our deep industry expertise and agile logistics network to connect manufacturers, buyers, and sellers worldwide.
                     </p>
                     <p class="intro-body-text mb-0">
-                        Beyond traditional trading, we take pride in acting as strategic business facilitators—empowering emerging startups, visionary entrepreneurs, and established industrial partners to scale new heights in the global marketplace. Driven by an unwavering commitment to integrity, transparency, and long-term value creation, Tapioverview LLP is dedicated to shaping resilient supply chains and fostering enduring international business relations.
+                        Beyond traditional trading, we take pride in acting as strategic business facilitators—empowering emerging startups, visionary entrepreneurs, and established industrial partners to scale new heights in the global marketplace. Driven by an unwavering commitment to integrity, transparency, and long-term value creation, Tapi Overview LLP is dedicated to shaping resilient supply chains and fostering enduring international business relations.
                     </p>
                 </div>
 
@@ -162,7 +162,7 @@
             <div class="row">
                 <div class="col-lg-10">
                     <p class="vision-text">
-                        To establish Tapioverseas LLP as a premier, globally trusted nexus in international trade, renowned for bridging markets, mitigating supply chain complexities, and fostering sustainable economic development across borders.
+                        To establish Tapi Overseas LLP as a premier, globally trusted nexus in international trade, renowned for bridging markets, mitigating supply chain complexities, and fostering sustainable economic development across borders.
                     </p>
                     <p class="vision-text mb-0">
                         We envision an interconnected, transparent, and resilient global trade ecosystem where strategic collaboration empowers new startups, visionary entrepreneurs, and established enterprises alike. By continuously expanding our operational footprint into emerging sectors—from critical industrial metals and petrochemicals to vital agricultural commodities—we strive to engineer enduring value, champion ethical business practices, and shape the future of global commerce together.
@@ -238,7 +238,7 @@
                 Connect with our trading team to discuss your energy and commodity requirements. Share your specifications and we'll craft a solution that meets your needs.
             </p>
             <div class="rfq-btn-wrapper">
-                <a href="contact.html" class="btn rfq-btn rounded-pill px-5 py-3 d-inline-flex align-items-center">
+                <a href="contact.php" class="btn rfq-btn rounded-pill px-5 py-3 d-inline-flex align-items-center">
                     Start RFQ <span class="ms-2">&rarr;</span>
                 </a>
             </div>
@@ -256,7 +256,7 @@
                     <ul class="list-unstyled footer-links">
                         <li class="mb-2"><a href="#">Home</a></li>
                         <li class="mb-2"><a href="commodities.html">Products</a></li>
-                        <li class="mb-2"><a href="contact.html">Contact</a></li>
+                        <li class="mb-2"><a href="contact.php">Contact</a></li>
                     </ul>
                 </div>
 
@@ -264,8 +264,8 @@
                 <div class="col-6 col-md-3 col-lg-2">
                     <h5 class="footer-col-title text-uppercase mb-3">Site Information</h5>
                     <ul class="list-unstyled footer-links">
-                        <li class="mb-2"><a href="#">Terms & Conditions</a></li>
-                        <li class="mb-2"><a href="#">Privacy Policy</a></li>
+                        <li class="mb-2"><a href="terms-condition.html">Terms & Conditions</a></li>
+                        <li class="mb-2"><a href="privacy-policy.html">Privacy Policy</a></li>
                     </ul>
                 </div>
 
@@ -273,8 +273,12 @@
                 <div class="col-md-6 col-lg-5">
                     <h5 class="footer-col-title text-uppercase mb-3">Locations</h5>
                     <div class="location-item">
-                        <p class="fw-bold mb-1 text-dark">Surat, Gujarat</p>
-                        <p class="text-muted small mb-0">SHOP NO. G-25, RAJ MAHEL COMPLEX, VIP Road, Vesu, Surat -395007 Gujarat, India</p>
+                        <p class="fw-bold mb-1 text-dark">📍 Surat, Gujarat</p>
+                        <p class="text-muted small mb-0">G-25, RAJ MAHEL COMPLEX, VIP Road, Vesu, Surat -395007 Gujarat, India</p>
+                    </div>
+                    <div class="location-item mb-3">
+                        <p class="fw-bold mb-1 text-dark">📍 Dubai, UAE</p>
+                        <p class="text-muted small mb-0">Ajman One Tower , Ajman, UAE</p>
                     </div>
                 </div>
 

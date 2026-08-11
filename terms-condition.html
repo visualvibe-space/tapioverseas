@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Terms & Conditions | TAPI OVERSEAS LLP</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Google Fonts: Montserrat -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <style>
+        /* ==========================================
+           TERMS & CONDITIONS PAGE
+        ========================================== */
+
+        .legal-hero {
+            position: relative;
+            min-height: 430px;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            background:
+                linear-gradient(
+                    110deg,
+                    rgba(4, 14, 22, 0.96),
+                    rgba(7, 22, 36, 0.92)
+                );
+        }
+
+        .legal-hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(
+                    circle at 80% 30%,
+                    rgba(197, 160, 89, 0.12),
+                    transparent 35%
+                );
+        }
+
+        .legal-hero-content {
+            position: relative;
+            z-index: 2;
+            padding-top: 80px;
+        }
+
+        .legal-eyebrow {
+            display: inline-block;
+            color: var(--accent-color);
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            margin-bottom: 18px;
+        }
+
+        .legal-hero h1 {
+            color: #ffffff;
+            font-size: clamp(2.5rem, 5vw, 4.2rem);
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 20px;
+        }
+
+        .legal-hero p {
+            max-width: 650px;
+            color: rgba(255, 255, 255, 0.75);
+            font-size: 1rem;
+            line-height: 1.7;
+            font-weight: 300;
+        }
+
+        .legal-section {
+            background: #ffffff;
+            padding: 85px 0;
+        }
+
+        .legal-intro {
+            max-width: 850px;
+            margin: 0 auto 55px;
+            text-align: center;
+        }
+
+        .legal-intro p {
+            color: #666;
+            line-height: 1.8;
+            font-size: 0.98rem;
+        }
+
+        .legal-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .terms-item {
+            padding: 0 0 35px;
+            margin-bottom: 35px;
+            border-bottom: 1px solid #e8e8e8;
+        }
+
+        .terms-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+
+        .terms-number {
+            color: var(--accent-color);
+            font-size: 0.8rem;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+
+        .terms-item h2 {
+            color: var(--primary-dark);
+            font-size: 1.35rem;
+            font-weight: 700;
+            margin-bottom: 14px;
+        }
+
+        .terms-item p {
+            color: #555;
+            font-size: 0.95rem;
+            line-height: 1.85;
+            margin-bottom: 0;
+        }
+
+        .contact-box {
+            margin-top: 55px;
+            padding: 35px;
+            background: #f8f9fa;
+            border-left: 4px solid var(--accent-color);
+            border-radius: 8px;
+        }
+
+        .contact-box h3 {
+            color: var(--primary-dark);
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .contact-box p {
+            color: #555;
+            font-size: 0.92rem;
+            line-height: 1.7;
+            margin-bottom: 5px;
+        }
+
+        .last-updated {
+            font-size: 0.78rem;
+            color: #888;
+            margin-top: 12px;
+        }
+
+        @media (max-width: 991.98px) {
+            .legal-hero {
+                min-height: 380px;
+            }
+
+            .legal-hero-content {
+                padding-top: 100px;
+            }
+
+            .legal-section {
+                padding: 60px 0;
+            }
+        }
+
+        @media (max-width: 575.98px) {
+            .legal-hero {
+                min-height: 350px;
+            }
+
+            .legal-hero-content {
+                padding-top: 90px;
+            }
+
+            .legal-hero h1 {
+                font-size: 2.4rem;
+            }
+
+            .legal-section {
+                padding: 50px 0;
+            }
+
+            .terms-item h2 {
+                font-size: 1.2rem;
+            }
+
+            .terms-item p {
+                font-size: 0.9rem;
+            }
+
+            .contact-box {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ==========================================
+         NAVBAR
+    ========================================== -->
+
+    <nav class="navbar navbar-expand-lg fixed-top custom-navbar">
+
+        <div class="container">
+
+            <!-- Logo & Branding -->
+            <a class="navbar-brand d-flex align-items-center" href="index.php">
+
+                <img
+                    src="images/logo.png"
+                    class="logo"
+                    alt="TAPI Overseas Logo"
+                >
+
+                <div class="brand-text-group">
+                    <span class="brand-title">TAPI OVERSEAS LLP</span>
+                    <span class="brand-tagline">Trade Beyond Boundaries</span>
+                </div>
+
+            </a>
+
+            <!-- Mobile Button -->
+            <button
+                class="navbar-toggler border-0 shadow-none"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbar"
+                aria-controls="navbar"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <i class="bi bi-list text-dark fs-2 hamburger-icon"></i>
+
+            </button>
+
+            <!-- Navigation -->
+            <div
+                class="collapse navbar-collapse justify-content-end"
+                id="navbar">
+
+                <ul class="navbar-nav align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    
+
+                    
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="commodities.html">
+                            Products
+                        </a>
+                    </li>
+
+                    <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+                        <a
+                            class="btn btn-outline-custom rounded-pill px-4"
+                            href="contact.php">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ==========================================
+         TERMS HERO
+    ========================================== -->
+
+    <section class="legal-hero">
+
+        <div class="container">
+
+            <div class="legal-hero-content">
+
+                <span class="legal-eyebrow">
+                    Legal Information
+                </span>
+
+                <h1>
+                    Terms &<br>
+                    Conditions
+                </h1>
+
+                <p>
+                    Please read these terms carefully before using the
+                    TAPI OVERSEAS LLP website and its related services.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         TERMS CONTENT
+    ========================================== -->
+
+    <section class="legal-section">
+
+        <div class="container">
+
+            <div class="legal-intro">
+
+                <h2 class="section-title">
+                    Terms of Use
+                </h2>
+
+                <div class="title-underline mx-auto"></div>
+
+                <p>
+                    These Terms and Conditions govern your access to and
+                    use of the TAPI OVERSEAS LLP website. By accessing
+                    this website, you acknowledge that you have read,
+                    understood, and agree to comply with these terms.
+                </p>
+
+            </div>
+
+
+            <div class="legal-content">
+
+                <!-- 01 -->
+
+                <div class="terms-item">
+
+                    <div class="terms-number">
+                        01 — Acceptance of Terms
+                    </div>
+
+                    <h2>
+                        Acceptance of Terms
+                    </h2>
+
+                    <p>
+                        By accessing and using the TAPI OVERSEAS LLP
+                        website and its services, you acknowledge that
+                        you have read, understood, and agree to be bound
+                        by these Terms and Conditions. If you do not agree
+                        with these terms, please discontinue use of the
+                        website.
+                    </p>
+
+                </div>
+
+
+                <!-- 02 -->
+
+                <div class="terms-item">
+
+                    <div class="terms-number">
+                        02 — Services
+                    </div>
+
+                    <h2>
+                        Services Description
+                    </h2>
+
+                    <p>
+                        TAPI OVERSEAS LLP is engaged in international
+                        trading and supply of commodities, including
+                        metals, minerals, agricultural commodities,
+                        fertilizers and other industrial products.
+                        Services and product availability may vary
+                        depending on market conditions, supply,
+                        regulatory requirements, and commercial
+                        arrangements.
+                    </p>
+
+                </div>
+
+
+                <!-- 03 -->
+
+                <div class="terms-item">
+
+                    <div class="terms-number">
+                        03 — Website Use
+                    </div>
+
+                    <h2>
+                        Use of Website
+                    </h2>
+
+                    <p>
+                        You agree to use this website only for lawful
+                        purposes and in a manner that does not infringe
+                        upon the rights of TAPI OVERSEAS LLP or any third
+                        party. You must not attempt to interfere with
+                        the operation, security, or availability of the
+                        website or use its content for unauthorized
+                        commercial purposes.
+                    </p>
+
+                </div>
+
+
+                <!-- 04 -->
+
+                <div class="terms-item">
+
+                    <div class="terms-number">
+                        04 — Intellectual Property
+                    </div>
+
+                    <h2>
+                        Intellectual Property
+                    </h2>
+
+                    <p>
+                        All content appearing on this website, including
+                        but not limited to text, graphics, logos,
+                        photographs, videos, designs, trademarks, and
+                        other materials, is owned by or licensed to
+                        TAPI OVERSEAS LLP unless otherwise stated.
+                        Such content may not be reproduced, distributed,
+                        modified, or commercially exploited without
+                        prior written permission.
+                    </p>
+
+                </div>
+
+
+                <!-- 05 -->
+
+                <div class="terms-item">
+
+                    <div class="terms-number">
+                        05 — Commercial Transactions
+                    </div>
+
+                    <h2>
+                        Business Transactions
+                    </h2>
+
+                    <p>
+                        Information displayed on this website is provided
+                        for general informational purposes and does not
+                        constitute a binding offer, quotation, or contract
+                        for any particular transaction. All commercial
+                        transactions, including pricing, specifications,
+                        quantities, delivery terms, payment conditions,
+                        and other obligations, shall be governed by
+                        separate written agreements between the relevant
+                        parties.
+                    </p>
+
+                </div>
+
+
+                <!-- 06 -->
+
+                <div class="terms-item">
+
+                    <div class="terms-number">
+                        06 — Liability
+                    </div>
+
+                    <h2>
+                        Limitation of Liability
+                    </h2>
+
+                    <p>
+                        TAPI OVERSEAS LLP makes reasonable efforts to
+                        maintain accurate and reliable information on
+                        this website. However, we do not guarantee that
+                        the website or its content will always be complete,
+                        accurate, current, or uninterrupted. To the
+                        maximum extent permitted by applicable law,
+                        TAPI OVERSEAS LLP shall not be liable for losses
+                        or damages arising from reliance on website
+                        content or use of the website.
+                    </p>
+
+                </div>
+
+
+                <!-- 07 -->
+
+                <div class="terms-item">
+
+                    <div class="terms-number">
+                        07 — Indemnification
+                    </div>
+
+                    <h2>
+                        Indemnification
+                    </h2>
+
+                    <p>
+                        You agree to indemnify and hold harmless
+                        TAPI OVERSEAS LLP, its partners, employees,
+                        representatives, and agents from claims,
+                        liabilities, damages, losses, and reasonable
+                        expenses arising from your unlawful use of the
+                        website, violation of these Terms and Conditions,
+                        or infringement of any third-party rights.
+                    </p>
+
+                </div>
+
+
+                <!-- 08 -->
+
+                <div class="terms-item">
+
+                    <div class="terms-number">
+                        08 — Governing Law
+                    </div>
+
+                    <h2>
+                        Governing Law
+                    </h2>
+
+                    <p>
+                        These Terms and Conditions shall be governed by
+                        and interpreted in accordance with the applicable
+                        laws of India. Any disputes arising in connection
+                        with these terms or the use of this website shall
+                        be subject to the jurisdiction of the competent
+                        courts having jurisdiction over the applicable
+                        business matter.
+                    </p>
+
+                </div>
+
+
+                <!-- 09 -->
+
+                <div class="terms-item">
+
+                    <div class="terms-number">
+                        09 — Modifications
+                    </div>
+
+                    <h2>
+                        Modifications to These Terms
+                    </h2>
+
+                    <p>
+                        TAPI OVERSEAS LLP reserves the right to update,
+                        modify, or revise these Terms and Conditions at
+                        any time. Changes will become effective when
+                        published on this website. Your continued use of
+                        the website following such changes constitutes
+                        your acceptance of the revised terms.
+                    </p>
+
+                </div>
+
+
+                <!-- 10 -->
+
+                <div class="terms-item">
+
+                    <div class="terms-number">
+                        10 — Contact
+                    </div>
+
+                    <h2>
+                        Contact Information
+                    </h2>
+
+                    <p>
+                        If you have questions, concerns, or requests
+                        regarding these Terms and Conditions, please
+                        contact TAPI OVERSEAS LLP using the official
+                        contact details provided on our website.
+                    </p>
+
+                </div>
+
+
+                <!-- Contact Box -->
+
+                <div class="contact-box">
+
+                    <h3>
+                        TAPI OVERSEAS LLP
+                    </h3>
+
+                    <p>
+                        For legal or general enquiries, please contact
+                        our team through the contact information listed
+                        on our website.
+                    </p>
+
+                    <p>
+                        <strong>Surat, Gujarat:</strong><br>
+                        G-25, RAJ MAHEL COMPLEX, VIP Road, Vesu, Surat -395007 Gujarat, India
+                    </p>
+
+                    <p>
+                        <strong>Dubai, UAE:</strong><br>
+                        Ajman One Tower , Ajman, UAE
+                    </p>
+
+                    <div class="last-updated">
+                        Last Updated: August 2026
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         FOOTER
+    ========================================== -->
+
+    <footer class="footer-section pt-5 pb-4 bg-white border-top">
+
+        <div class="container py-lg-4">
+
+            <div class="row g-4 justify-content-between">
+
+                <div class="col-6 col-md-3 col-lg-2">
+
+                    <h5 class="footer-col-title text-uppercase mb-3">
+                        Quick Links
+                    </h5>
+
+                    <ul class="list-unstyled footer-links">
+
+                        <li class="mb-2">
+                            <a href="index.php">Home</a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="commodities.html">Products</a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="contact.php">Contact</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <div class="col-6 col-md-3 col-lg-2">
+
+                    <h5 class="footer-col-title text-uppercase mb-3">
+                        Site Information
+                    </h5>
+
+                    <ul class="list-unstyled footer-links">
+
+                        <li class="mb-2">
+                            <a href="terms.html">
+                                Terms & Conditions
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="privacy-policy.html">
+                                Privacy Policy
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <div class="col-md-6 col-lg-5">
+
+                    <h5 class="footer-col-title text-uppercase mb-3">
+                        Locations
+                    </h5>
+
+                    <div class="location-item mb-3">
+
+                        <p class="fw-bold mb-1 text-dark">
+                            📍 Surat, Gujarat
+                        </p>
+
+                        <p class="text-muted small mb-0">
+                            G-25, RAJ MAHEL COMPLEX, VIP Road, Vesu, Surat -395007 Gujarat, India
+                        </p>
+
+                    </div>
+
+                    <div class="location-item">
+
+                        <p class="fw-bold mb-1 text-dark">
+                            📍 Dubai, UAE
+                        </p>
+
+                        <p class="text-muted small mb-0">
+                            Ajman One Tower , Ajman, UAE
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="row mt-5 pt-4 border-top">
+
+                <div class="col-12 text-center">
+
+                    <p class="text-muted small mb-0">
+                        &copy; 2026 TAPI OVERSEAS LLP.
+                        All Rights Reserved.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
