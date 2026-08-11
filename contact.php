@@ -6,21 +6,21 @@
 // ============================================
 // CONFIGURATION
 // ============================================
-// define('DB_HOST', 'localhost');
-// define('DB_NAME', 'u677332555_tapioverseas');
-// define('DB_USER', 'u677332555_tapioverseas');      
-// define('DB_PASS', 'TapiOverseas@786');          
-// define('DB_CHARSET', 'utf8mb4');
+define('DB_HOST', 'localhost');
+define('DB_NAME', 'u677332555_tapioverseas');
+define('DB_USER', 'u677332555_tapioverseas');      
+define('DB_PASS', 'TapiOverseas@786');          
+define('DB_CHARSET', 'utf8mb4');
 
 // ============================================
 // DATABASE CONNECTION
 // ============================================
 
-define('DB_HOST', 'localhost:3308');
-define('DB_NAME', 'tapi_overseas');
-define('DB_USER', 'root');      
-define('DB_PASS', '');          
-define('DB_CHARSET', 'utf8mb4');
+// define('DB_HOST', 'localhost:3308');
+// define('DB_NAME', 'tapi_overseas');
+// define('DB_USER', 'root');      
+// define('DB_PASS', '');          
+// define('DB_CHARSET', 'utf8mb4');
 
 
 
