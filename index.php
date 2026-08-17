@@ -298,5 +298,9 @@
 
     <!-- Custom JS -->
     <script src="js/script.js"></script>
+    <!-- WhatsApp Floating Widget -->
+    <a href="https://wa.me/+917830126220" target="_blank" class="whatsapp-float">
+        <i class="bi bi-whatsapp"></i>
+    </a>
 </body>
 </html>

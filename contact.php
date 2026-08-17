@@ -538,8 +538,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['submit_contact'])) {
                             <p class="text-muted small ps-4 mb-0"><strong>Surat:</strong> G-25, RAJ MAHEL COMPLEX, VIP Road, Vesu, Surat - 395007 Gujarat, India</p>  
                             <p class="text-muted small ps-4 mb-2"><strong>Dubai:</strong> Ajman One Tower , Ajman, UAE</p>
                             <p class="text-muted large ps-4 mb-0"><strong>Contact us:</strong></p>
-                            <p class="text-muted large ps-4 mb-0"><strong></strong><b> Mr Mukesh Kumar (CEO)</b></p>
-                            <p class="text-muted large ps-4 mb-0"><strong></strong><b> Mr Vikram Shetty (HoIB)</b></p>
+                            <p class="text-muted large ps-4 mb-0"><strong></strong><b> Mr Mukesh Kumar (CEO) : +917830126220</b></p>
+                            <p class="text-muted large ps-4 mb-0"><strong></strong><b> Mr Vikram Shetty (HoIB) : +971543128004</b></p>
                         </div>
                     </div>
                 </div>
@@ -695,5 +695,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['submit_contact'])) {
     
     <!-- Custom JS -->
     <script src="js/script.js"></script>
+    <!-- WhatsApp Floating Widget -->
+    <a href="https://wa.me/+917830126220" target="_blank" class="whatsapp-float">
+        <i class="bi bi-whatsapp"></i>
+    </a>
 </body>
 </html>
