@@ -135,7 +135,7 @@
                 <!-- Right Column: Updated Image Card -->
                 <div class="col-lg-5">
                     <div class="intro-image-wrapper">
-                        <img src="assets/introduction.jpeg" alt="Global Shipping & Logistics" class="img-fluid rounded-4 shadow-lg" onerror="this.src='assets/videos/cinematic.png'">
+                        <img src="assets/introduction.jpeg" alt="Global Shipping & Logistics" class="img-fluid rounded-4 shadow-lg">
                     </div>
                 </div>
             </div>
@@ -185,14 +185,14 @@
             <div class="row g-4">
                 <div class="col-md-6">
                     <div class="offer-card p-3 bg-white rounded-4 shadow-sm">
-                        <img src="assets/GlobalImport&ExportSolutions.jpeg" alt="Import Export Logistics" class="img-fluid rounded-3 mb-3" onerror="this.src='assets/videos/cinematic.png'">
+                        <img src="assets/GlobalImport&ExportSolutions.jpeg" alt="Import Export Logistics" class="img-fluid rounded-3 mb-3">
                         <h4 class="fw-bold text-dark px-2 mb-2">Global Import & Export Solutions</h4>
                         <p class="text-muted px-2 small mb-2">Seamless cross-border management ensuring reliable, timely delivery of industrial goods and commodities worldwide.</p>
                     </div>
                 </div>
                 <div class="col-md-6">
                     <div class="offer-card p-3 bg-white rounded-4 shadow-sm">
-                        <img src="assets/StrategicBusinessFacilitation.jpeg" alt="Commodity Trading" class="img-fluid rounded-3 mb-3" onerror="this.src='assets/videos/cinematic.png'">
+                        <img src="assets/StrategicBusinessFacilitation.jpeg" alt="Commodity Trading" class="img-fluid rounded-3 mb-3">
                         <h4 class="fw-bold text-dark px-2 mb-2">Strategic Business Facilitation</h4>
                         <p class="text-muted px-2 small mb-2">Empowering commercial growth with expert market intelligence, secure sourcing channels, and transparent partnership frameworks.</p>
                     </div>
@@ -204,7 +204,7 @@
     <!-- Our Commodities Section (Left-Aligned Layout matching Canva) -->
     <section class="commodities-banner-section">
         <div class="commodities-bg-container">
-            <img src="assets/videos/5th.jpeg" alt="Our Commodities Background" class="commodities-bg-img" onerror="this.src='assets/videos/cinematic.png'">
+            <img src="assets/videos/5th.jpeg" alt="Our Commodities Background" class="commodities-bg-img">
         </div>
         <div class="commodities-overlay"></div>
 
