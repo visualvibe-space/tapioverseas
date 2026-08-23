@@ -24,6 +24,9 @@
             scroll-behavior: smooth;
         }
     </style>
+    <!-- Favicon -->
+<link rel="icon" type="image/png" sizes="32x32" href="/images/logo.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/logo.png">
 </head>
 <body>
 
