@@ -529,7 +529,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['submit_contact'])) {
                                 <i class="bi bi-envelope-fill text-primary fs-5 me-2 mt-1"></i>
                                 <h5 class="fw-bold text-dark mb-0 pt-1">Email Support</h5>
                             </div>
-                            <p class="text-muted small ps-4 mb-0"><a href="mailto:info.tapioverseas@gmail.com" class="text-decoration-none text-muted">info.tapioverseas@gmail.com</a></p>
+                            <p class="text-muted small ps-4 mb-0"><a href="mailto:tapioverseas04@gmail.com" class="text-decoration-none text-muted">tapioverseas04@gmail.com</a></p>
                         </div>
 
                         <!-- Branch Locations -->
@@ -542,7 +542,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['submit_contact'])) {
                             <p class="text-muted small ps-4 mb-2"><strong>Dubai:</strong> Ajman One Tower , Ajman, UAE</p>
                             <p class="text-muted large ps-4 mb-0"><strong>Contact us:</strong></p>
                             <p class="text-muted large ps-4 mb-0"><strong></strong><b> Mr Mukesh Kumar (CEO)</b></p>
-                            <p class="text-muted large ps-4 mb-0"><strong></strong><b> Mr Vikram Shetty (HoIS)</b></p>
+                            <p class="text-muted large ps-4 mb-0"><strong></strong><b> </b></p>
                         </div>
                     </div>
                 </div>
@@ -647,8 +647,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['submit_contact'])) {
                         <p class="text-muted small mb-0">SHOP NO. G-25, RAJ MAHEL COMPLEX, VIP Road, Vesu, Surat - 395007 Gujarat, India</p>
                     </div>
                     <div class="location-item mb-3">
-                        <p class="fw-bold mb-1 text-dark">📍 Dubai, UAE</p>
-                        <p class="text-muted small mb-0">Ajman One Tower , Ajman, UAE</p>
+                        
                     </div>
                 </div>
             </div>

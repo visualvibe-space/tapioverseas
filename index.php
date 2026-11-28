@@ -280,8 +280,7 @@
                         <p class="text-muted small mb-0">G-25, RAJ MAHEL COMPLEX, VIP Road, Vesu, Surat -395007 Gujarat, India</p>
                     </div>
                     <div class="location-item mb-3">
-                        <p class="fw-bold mb-1 text-dark">📍 Dubai, UAE</p>
-                        <p class="text-muted small mb-0">Ajman One Tower , Ajman, UAE</p>
+                        
                     </div>
                 </div>
 
